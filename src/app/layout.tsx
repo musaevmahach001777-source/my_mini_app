@@ -6,13 +6,13 @@ import { BottomNav } from "@/components/layout/BottomNav";
 
 const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
 
 const orbitron = Orbitron({
   variable: "--font-orbitron",
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
 
